@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="dataSourceStorageLocal" created-in="WS-261.25134.101">
+    <data-source name="@localhost" uuid="be345f36-0469-4d1b-8033-0cccd2cf31ad">
+      <database-info product="Mongo DB" version="8.0.12" jdbc-version="4.2" driver-name="MongoDB JDBC Driver" driver-version="1.21" dbms="MONGO" exact-version="8.0.12" exact-driver-version="1.21" />
+      <case-sensitivity plain-identifiers="mixed" quoted-identifiers="mixed" />
+      <secret-storage>master_key</secret-storage>
+      <auth-provider>no-auth</auth-provider>
+      <schema-mapping>
+        <introspection-scope>
+          <node kind="schema" qname="wandergenie" />
+        </introspection-scope>
+      </schema-mapping>
+    </data-source>
+  </component>
+</project>
